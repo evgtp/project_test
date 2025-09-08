@@ -1,0 +1,7 @@
+.header {
+  display: flex;
+  justify-content: center;
+}
+.title__header {
+  color: #03baf7;
+}
